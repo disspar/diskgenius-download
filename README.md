@@ -1,11 +1,15 @@
 # DiskGenius 6.0.0 Download for Windows 10/11 — Partition Manager and Recovery
 
+![version](https://img.shields.io/badge/version-6.0.0-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20%7C%20Server-0078D4) ![installer](https://img.shields.io/badge/installer-58.8_MB-informational) ![SHA-256](https://img.shields.io/badge/SHA--256-published-00a86b)
+
+## Introduction
+
 DiskGenius works at the partition table level: it reads MBR, GPT and Apple maps, resizes or splits a volume by moving the filesystem rather than the data, and rebuilds a damaged table from a backup copy. Recovery scans raw sectors for known file signatures, which is how files come back from a volume Windows now reports as RAW. The same console clones a disk to an SSD with 4K alignment, converts MBR to GPT for a UEFI boot and mounts VMDK, VDI and VHDX images as local drives. A WinPE builder writes bootable media for machines that no longer start.
 
 Partition operations are queued rather than applied one by one. A resize, a move and a format sit in a pending list, and nothing touches the disk until the list is committed; that is also when the tool asks for a reboot if the target volume is the one Windows is running from. Because a move rewrites the partition table and shifts the filesystem start, an interrupted operation can leave a volume unmountable, which is why the pending list shows the exact sector offsets before the commit.
 
 <p align="center">
-  <a href="https://download2.eassos.com/DGEngSetup6001631.exe">
+  <a href="https://download2.eassos.com/DGEngSetup6001631.exe" rel="nofollow">
     <img src="https://img.shields.io/badge/DOWNLOAD-DiskGenius_6.0.0-1B5E9B?style=for-the-badge&logo=windows&logoColor=white" alt="Download DiskGenius">
   </a>
 </p>
@@ -17,14 +21,6 @@ Partition operations are queued rather than applied one by one. A resize, a move
 | **Architecture** | x64 / x86 |
 | **Platform** | Windows 10, Windows 11, Windows Server 2012 R2+ |
 | **License** | Freemium |
-
-## Download
-
-| Package | Size | Link |
-|---|---|---|
-| **DiskGenius 6.0.0** | 58.8 MB | [Download](https://download2.eassos.com/DGEngSetup6001631.exe) |
-
-The setup file is hosted by Eassos and downloads without a redirect through an ad page.
 
 ## Works with
 
@@ -53,7 +49,7 @@ Compare the two strings before running the setup; a mismatch is a reason to disc
 3. Launch DiskGenius and accept the UAC prompt — partition and recovery work needs raw disk access.
 4. Silent install for a fleet image: `DGEngSetup6001631.exe /VERYSILENT /NORESTART`.
 
-## What it does
+## Key Features
 
 - Resize, split, merge and convert partitions on MBR and GPT disks
 - Recovers deleted files and rebuilds RAW partitions from a signature scan
