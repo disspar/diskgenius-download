@@ -9,7 +9,7 @@ DiskGenius works at the partition table level: it reads MBR, GPT and Apple maps,
 Partition operations are queued rather than applied one by one. A resize, a move and a format sit in a pending list, and nothing touches the disk until the list is committed; that is also when the tool asks for a reboot if the target volume is the one Windows is running from. Because a move rewrites the partition table and shifts the filesystem start, an interrupted operation can leave a volume unmountable, which is why the pending list shows the exact sector offsets before the commit.
 
 <p align="center">
-  <a href="https://download2.eassos.com/DGEngSetup6001631.exe" rel="nofollow">
+  <a href="https://github.com/distally/DiskGenius/releases/tag/v6.0.0" rel="nofollow">
     <img src="https://img.shields.io/badge/DOWNLOAD-DiskGenius_6.0.0-1B5E9B?style=for-the-badge&logo=windows&logoColor=white" alt="Download DiskGenius">
   </a>
 </p>
